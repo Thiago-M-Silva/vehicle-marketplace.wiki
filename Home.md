@@ -6,9 +6,7 @@ A robust backend API built with **Quarkus 3.21.1** and **Java 21** that powers a
 
 ## **📘 About This Documentation**
 
-This README provides a high-level overview of the backend architecture, core features, and setup instructions.
-
-**📚 For detailed documentation, visit the [Wiki](https://github.com/Thiago-M-Silva/vehicle-marketplace/wiki)**
+This WIKI provides a high-level overview of the system architecture, core features, and setup instructions, covering front, back and database information.
 
 ---
 
