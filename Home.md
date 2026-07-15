@@ -1,4 +1,4 @@
-# **Rice Power Vehicles — Vehicle Marketplace**
+# **Horse Power Vehicles — Vehicle Marketplace**
 
 A robust backend API built with **Quarkus 3.21.1** and **Java 21** that powers a comprehensive vehicle marketplace for buying, selling, and renting cars, bikes, boats, planes, and more. The system provides complete vehicle lifecycle management, document handling, payment processing, and role-based access control for both customers and administrators.
 
@@ -459,13 +459,11 @@ The database includes enum tables for validation with ID and Value fields:
 * Responsive design  
 * Animations  
 * Form validation  
-* Dark theme support  
 * Stripe integration  
 * Keycloak integration
 
 ### **Design References**
 
-* Rice Shower (Uma Musume character)  
 * [Leilo](https://leilo.com.br/)  
 * [BYD Brazil](https://www.byd.com/br)  
 * [Webmotors](https://www.webmotors.com.br/)  
@@ -561,18 +559,6 @@ src/test/java/org/acme/
 
 * **Swagger UI**: [http://localhost:8080/q/swagger-ui/](http://localhost:8080/q/swagger-ui/) (requires running project)  
 * **Postman Collection**: Available in project repository
-
----
-
-## **📄 License**
-
-\[Add your license information here\]
-
----
-
-## **🤝 Contributing**
-
-\[Add contribution guidelines here\]
 
 ---
 
