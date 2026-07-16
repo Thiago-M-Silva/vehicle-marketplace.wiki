@@ -565,3 +565,10 @@ src/test/java/org/acme/
 ## **📞 Contact**
 
 For questions and support, please refer to the [Wiki](https://github.com/Thiago-M-Silva/vehicle-marketplace/wiki) or open an issue on GitHub.
+
+## **Images**
+<img width="1905" height="1895" alt="vehicle_marketplace_add_vehicle" src="https://github.com/user-attachments/assets/45109533-2f85-4c04-a3db-0a2c2fe135f8" />
+<img width="1905" height="1852" alt="vehicle_marketplace_catalog" src="https://github.com/user-attachments/assets/db70ce64-2e60-4474-b1b0-08b45c291f1a" />
+<img width="1905" height="3420" alt="vehicle_marketplace_home" src="https://github.com/user-attachments/assets/81a82c5a-7371-4596-881e-8fd78d3ed201" />
+<img width="1905" height="1515" alt="vehicle_marketplace_profile_page" src="https://github.com/user-attachments/assets/a372924c-7684-4a27-b03c-0e0925ff2642" />
+<img width="1905" height="1515" alt="vehicle_marketplace_register" src="https://github.com/user-attachments/assets/9885a403-30c2-4624-9dbe-d91b813b9c10" />
